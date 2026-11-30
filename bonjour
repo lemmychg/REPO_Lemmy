@@ -1,0 +1,3 @@
+#!/bin/bash
+
+echo "Bonjour a vous, $1 $2 !"
